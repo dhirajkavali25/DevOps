@@ -1,2 +1,5 @@
 First Git Command!!
- 
+ d1
+gags
+gags1
+gags2
